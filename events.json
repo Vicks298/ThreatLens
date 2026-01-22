@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2025-01-01 12:01:00",
+    "source_ip": "185.220.101.1",
+    "user": "root",
+    "event_type": "FAILED_LOGIN"
+  }
+]
+

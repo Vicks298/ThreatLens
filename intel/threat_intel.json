@@ -1,0 +1,8 @@
+[
+  {
+    "indicator": "185.220.101.1",
+    "threat": "Known Tor Exit Node used for brute force attacks",
+    "confidence": "High",
+    "attack_type": "Brute Force"
+  }
+]
